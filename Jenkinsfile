@@ -15,13 +15,13 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\Users\Chandan Kishor M N\AppData\Local\Microsoft\WindowsApps\python.exe'
+                bat 'C:\\Users\\Chandan Kishor M N\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe'
             }
         }
 
         stage('3. Build & Tag Docker Image') {
             steps {
-                bat "C:\Users\Chandan Kishor M N\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe"
+                bat "C:\\Users\\Chandan Kishor M N\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe"
             }
         }
 
